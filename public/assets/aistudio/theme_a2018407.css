@@ -1,0 +1,11 @@
+:root {
+  --color-primary: #2A0B10;
+  --color-secondary: #F5EFE4;
+  --color-accent: #B6975B;
+  --color-ink: #1A1412;
+  --color-muted: #8D7C70;
+  --color-surface: #3B171D;
+  --radius-card: 1.25rem;
+  --shadow-soft: 0 24px 80px rgba(0,0,0,.18);
+  --ease-out-expo: cubic-bezier(.16,1,.3,1);
+}

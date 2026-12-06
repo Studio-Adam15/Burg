@@ -1,0 +1,157 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Menu Product",
+      "description": "A BURGERIZZ menu item managed by administrators and displayed on the public menu.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "nameAr": { "type": "string", "maxLength": 120 },
+        "categoryId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "description": { "type": "string", "maxLength": 500 },
+        "price": { "type": "number" },
+        "mealPrice": { "type": "number" },
+        "priceLabel": { "type": "string", "maxLength": 40 },
+        "mealLabel": { "type": "string", "maxLength": 40 },
+        "options": { "type": "array" },
+        "extras": { "type": "array" },
+        "imageUrl": { "type": "string", "maxLength": 1000 },
+        "available": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "reviewStatus": {
+          "type": "string",
+          "enum": ["needs_review", "verified", "approved"]
+        },
+        "sourcePage": { "type": "string", "maxLength": 16 },
+        "availabilityNote": { "type": "string", "maxLength": 120 },
+        "sortOrder": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "categoryId", "price", "available", "featured", "sortOrder", "updatedAt"]
+    },
+    "Category": {
+      "title": "Menu Category",
+      "description": "Category grouping for BURGERIZZ menu items.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "nameAr": { "type": "string", "maxLength": 80 },
+        "sortOrder": { "type": "number" },
+        "active": { "type": "boolean" }
+      },
+      "required": ["name", "sortOrder", "active"]
+    },
+    "MenuSheet": {
+      "title": "Official Menu Sheet Image",
+      "description": "Full official menu board photo uploaded by the restaurant administrator.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "category": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "imageUrl": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "sortOrder": { "type": "number" },
+        "active": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "imageUrl", "sortOrder", "active", "updatedAt"]
+    },
+    "Order": {
+      "title": "Customer Order",
+      "description": "Submitted customer order stored for kitchen fulfillment and admin management.",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "minLength": 3, "maxLength": 32, "pattern": "^[A-Z0-9\\-]+$" },
+        "customerName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "customerPhone": { "type": "string", "minLength": 7, "maxLength": 30 },
+        "fulfillmentType": { "type": "string", "enum": ["pickup", "delivery"] },
+        "deliveryAddress": { "type": "string", "maxLength": 300 },
+        "deliveryDetails": { "type": "object" },
+        "latitude": { "type": "number" },
+        "longitude": { "type": "number" },
+        "mapLocationUrl": { "type": "string", "maxLength": 500 },
+        "notes": { "type": "string", "maxLength": 500 },
+        "items": { "type": "array" },
+        "subtotal": { "type": "number" },
+        "total": { "type": "number" },
+        "status": {
+          "type": "string",
+          "enum": ["New", "Confirmed", "Preparing", "Ready", "Completed", "Cancelled"]
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "orderNumber",
+        "customerName",
+        "customerPhone",
+        "fulfillmentType",
+        "items",
+        "subtotal",
+        "total",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "RestaurantSettings": {
+      "title": "Restaurant Settings",
+      "description": "Verified contact details, hours, locations, and ordering settings for BURGERIZZ.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "tagline": { "type": "string", "maxLength": 200 },
+        "storyHeadline": { "type": "string", "maxLength": 160 },
+        "storyBody": { "type": "string", "maxLength": 1500 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "address": { "type": "string", "maxLength": 250 },
+        "branchName": { "type": "string", "maxLength": 120 },
+        "openingHours": { "type": "string", "maxLength": 250 },
+        "mapsUrl": { "type": "string", "maxLength": 500 },
+        "instagramUrl": { "type": "string", "maxLength": 300 },
+        "facebookUrl": { "type": "string", "maxLength": 300 },
+        "logoUrl": { "type": "string", "maxLength": 500 },
+        "pickupEnabled": { "type": "boolean" },
+        "deliveryEnabled": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "pickupEnabled", "deliveryEnabled", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "Authorized Administrator",
+      "description": "Authorized admin role registry keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "minLength": 3, "maxLength": 150 },
+        "role": { "type": "string", "enum": ["admin"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable menu items, writable only by verified administrators."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Publicly readable menu categories, writable only by verified administrators."
+    },
+    "/menuSheets/{sheetId}": {
+      "schema": { "$ref": "#/entities/MenuSheet" },
+      "description": "Official menu board images uploaded by administrators."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders. Customers may create validated new orders; only administrators can read, list, update, or delete orders."
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/RestaurantSettings" },
+      "description": "Public restaurant configuration readable by all visitors, writable only by administrators."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Administrator access control list, readable and writable only by verified administrators."
+    }
+  }
+}

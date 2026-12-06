@@ -1,0 +1,11 @@
+Suggested packages
+------------------
+npm install motion lucide-react
+
+Optional for richer scroll choreography:
+npm install gsap @gsap/react lenis
+
+Optional 3D:
+npm install three @react-three/fiber @react-three/drei
+
+Note: GSAP, Lenis and Three.js are optional; use them only when the specific effect needs them.

@@ -1,0 +1,1643 @@
+{
+  "brand": "BURGERIZZ",
+  "sourceMenuUrl": "https://burgerizz.com/menu/",
+  "currency": "JOD",
+  "categories": [
+    {
+      "id": "beef-burgers",
+      "name": "Beef Burgers",
+      "nameAr": "بيرغر لحم",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "chicken-burgers",
+      "name": "Chicken Burgers",
+      "nameAr": "بيرغر دجاج",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "id": "tenders",
+      "name": "Tenders",
+      "nameAr": "تندرز",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "id": "side-orders",
+      "name": "Side Orders",
+      "nameAr": "أطباق جانبية",
+      "sortOrder": 4,
+      "active": true
+    },
+    {
+      "id": "hot-dogs",
+      "name": "Hot Dogs",
+      "nameAr": "هوت دوج",
+      "sortOrder": 5,
+      "active": true
+    },
+    {
+      "id": "kids-meals",
+      "name": "Kids Meals",
+      "nameAr": "وجبات الاطفال",
+      "sortOrder": 6,
+      "active": true
+    },
+    {
+      "id": "healthy-meals",
+      "name": "Healthy Meals",
+      "nameAr": "الوجبات الصحية",
+      "sortOrder": 7,
+      "active": true
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "nameAr": "فطور بيرغرايز",
+      "sortOrder": 8,
+      "active": true
+    },
+    {
+      "id": "ice-cream",
+      "name": "Ice Cream",
+      "nameAr": "بيرغرايز ايس كريم",
+      "sortOrder": 9,
+      "active": true
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "nameAr": "المشروبات",
+      "sortOrder": 10,
+      "active": true
+    }
+  ],
+  "referenceMenuBoards": [
+    {
+      "id": "sheet-p1-cover",
+      "title": "BURGERIZZ Official Menu — Cover (P1)",
+      "category": "Cover",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P1-06-2026.webp"
+    },
+    {
+      "id": "sheet-p2-beef-1",
+      "title": "Beef Burgers — Page 2 (بيرغر لحم)",
+      "category": "Beef Burgers",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P2-06-2026.webp"
+    },
+    {
+      "id": "sheet-p3-beef-hotdog",
+      "title": "Beef Burgers & Hot Dog — Page 3 (بيرغر لحم / هوت دوج)",
+      "category": "Beef Burgers & Hot Dog",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P3-06-2026.webp"
+    },
+    {
+      "id": "sheet-p4-chicken-1",
+      "title": "Chicken Burgers — Page 4 (بيرغر دجاج)",
+      "category": "Chicken Burgers",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P4-06-2026.webp"
+    },
+    {
+      "id": "sheet-p5-chicken-kids",
+      "title": "Chicken Burgers & Kids Meals — Page 5 (دجاج / وجبات الأطفال)",
+      "category": "Chicken & Kids Meals",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P5-06-2026.webp"
+    },
+    {
+      "id": "sheet-p6-sides-tenders",
+      "title": "Side Orders & Tenders — Page 6 (أطباق جانبية / تندرز)",
+      "category": "Side Orders & Tenders",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P6-06-2026.webp"
+    },
+    {
+      "id": "sheet-p7-drinks-healthy",
+      "title": "Drinks, Ice Cream & Healthy Meals — Page 7 (المشروبات / الصحية)",
+      "category": "Drinks & Healthy Meals",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P7-06-2026.webp"
+    },
+    {
+      "id": "sheet-p8-breakfast",
+      "title": "Burgerizz Breakfast — Page 8 (فطور بيرغرايز)",
+      "category": "Breakfast",
+      "imagePath": "/menu-boards/Burgerizz-Menu-P8-06-2026.webp"
+    }
+  ],
+  "products": [
+    {
+      "productId": "machine",
+      "englishName": "Machine",
+      "arabicName": "ماشين",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/machine.webp",
+      "price": 4.3,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 4.3
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.85
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P2",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "burgerizz-classic",
+      "englishName": "Burgerizz Classic",
+      "arabicName": "بيرغرايز كلاسيك",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/burgerizz-classic.webp",
+      "price": 3.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.5
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 4.95
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P2",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "burner-beef",
+      "englishName": "Burner Beef",
+      "arabicName": "بيرنر بيف",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/burner-beef.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P2",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "legend",
+      "englishName": "Legend",
+      "arabicName": "ليجيند",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/legend.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P2",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "rocca",
+      "englishName": "Rocca",
+      "arabicName": "روكا",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/rocca.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P2",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "white-mushroom",
+      "englishName": "White Mushroom",
+      "arabicName": "وايت ماشروم",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/white-mushroom.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P2",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "mini-cheese-burger",
+      "englishName": "Mini Cheese Burger",
+      "arabicName": "ميني تشيز بيرغر",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/mini-cheese-burger.webp",
+      "price": 2.85,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2.85
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P3",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "al-quds",
+      "englishName": "Al Quds",
+      "arabicName": "القدس",
+      "category": "beef-burgers",
+      "imagePath": "/menu-products/beef-burgers/al-quds.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-beef-patty",
+          "label": "Add-On Beef Patty",
+          "labelAr": "أضف شريحة لحم",
+          "price": 1.35
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P3",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "classic-hot-dog",
+      "englishName": "Classic Hot Dog",
+      "arabicName": "كلاسيك هوت دوج",
+      "category": "hot-dogs",
+      "imagePath": "/menu-products/hot-dogs/classic-hot-dog.webp",
+      "price": 2.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2.75
+        },
+        {
+          "id": "meal",
+          "label": "Make it a Meal (+1.50)",
+          "labelAr": "وجبة",
+          "price": 4.25
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P3",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "machine-chicken",
+      "englishName": "Machine Chicken",
+      "arabicName": "ماشين دجاج",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/machine-chicken.webp",
+      "price": 4.3,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 4.3
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.85
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P4",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "gold",
+      "englishName": "Gold",
+      "arabicName": "جولد",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/gold.webp",
+      "price": 2.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2.75
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 3.95
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P4",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "burner-chicken",
+      "englishName": "Burner Chicken",
+      "arabicName": "بيرنر تشيكن",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/burner-chicken.webp",
+      "price": 3.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.5
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 4.95
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P4",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "crunchy",
+      "englishName": "Crunchy",
+      "arabicName": "كرنشي",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/crunchy.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich-original",
+          "label": "Sandwich (Original)",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "sandwich-spicy",
+          "label": "Sandwich (Spicy Sauce)",
+          "labelAr": "ساندويش حار",
+          "price": 3.95
+        },
+        {
+          "id": "meal-original",
+          "label": "Meal (Original)",
+          "labelAr": "وجبة",
+          "price": 5.5
+        },
+        {
+          "id": "meal-spicy",
+          "label": "Meal (Spicy Sauce)",
+          "labelAr": "وجبة حار",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P4",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "hot-z",
+      "englishName": "Hot Z",
+      "arabicName": "هوت Z",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/hot-z.webp",
+      "price": 4.3,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 4.3
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.85
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P4",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "crunch-slaw",
+      "englishName": "Crunch Slaw",
+      "arabicName": "كرنش سلو",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/crunch-slaw.webp",
+      "price": 3.95,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.95
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 5.5
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P4",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "royal",
+      "englishName": "Royal",
+      "arabicName": "رويال",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/royal.webp",
+      "price": 3.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3.5
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 4.95
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P5",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "mini-gold-burger",
+      "englishName": "Mini Gold Burger",
+      "arabicName": "ميني جولد بيرغر",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/mini-gold-burger.webp",
+      "price": 2.1,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2.1
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P5",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "zinger-supreme",
+      "englishName": "Zinger Supreme",
+      "arabicName": "زنجر سوبريم",
+      "category": "chicken-burgers",
+      "imagePath": "/menu-products/chicken-burgers/zinger-supreme.webp",
+      "price": 2.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2.75
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 3.8
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-chicken-patty",
+          "label": "Add-On Chicken Patty",
+          "labelAr": "أضف شريحة دجاج",
+          "price": 1.25
+        },
+        {
+          "id": "go-large-fries",
+          "label": "Go Large Fries",
+          "labelAr": "كبّر البطاطا",
+          "price": 0.75
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P5",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "kids-beef-meal",
+      "englishName": "Kids Beef Meal",
+      "arabicName": "وجبة لحمة الاطفال",
+      "category": "kids-meals",
+      "imagePath": "/menu-products/kids-meals/kids-beef-meal.webp",
+      "price": 1.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "burger-only",
+          "label": "Kids Burger Only",
+          "labelAr": "بيرغر الاطفال",
+          "price": 1.75
+        },
+        {
+          "id": "meal",
+          "label": "Kids Beef Meal",
+          "labelAr": "وجبة لحمة الاطفال",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P5",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "kids-chicken-meal",
+      "englishName": "Kids Chicken Meal",
+      "arabicName": "وجبة دجاج الاطفال",
+      "category": "kids-meals",
+      "imagePath": "/menu-products/kids-meals/kids-chicken-meal.webp",
+      "price": 1.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "burger-only",
+          "label": "Kids Burger Only",
+          "labelAr": "بيرغر الاطفال",
+          "price": 1.75
+        },
+        {
+          "id": "meal",
+          "label": "Kids Chicken Meal",
+          "labelAr": "وجبة دجاج الاطفال",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P5",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "kids-nuggets-meal",
+      "englishName": "Kids Nuggets Meal",
+      "arabicName": "وجبة ناجتس الاطفال",
+      "category": "kids-meals",
+      "imagePath": "/menu-products/kids-meals/kids-nuggets-meal.webp",
+      "price": 2.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "meal",
+          "label": "Kids Nuggets Meal",
+          "labelAr": "وجبة ناجتس الاطفال",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P5",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "hash-brown",
+      "englishName": "Hash Brown",
+      "arabicName": "هاش براون",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/hash-brown.webp",
+      "price": 1.85,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "3pcs",
+          "label": "3 pcs",
+          "labelAr": "٣ قطع",
+          "price": 1.85
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "onion-rings",
+      "englishName": "Onion Rings",
+      "arabicName": "حلقات البصل",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/onion-rings.webp",
+      "price": 2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "8pcs",
+          "label": "8 pcs",
+          "labelAr": "٨ قطع",
+          "price": 2
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "chicken-nuggets",
+      "englishName": "Chicken Nuggets",
+      "arabicName": "ناجتس الدجاج",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/chicken-nuggets.webp",
+      "price": 2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "6pcs",
+          "label": "6 pcs",
+          "labelAr": "٦ قطع",
+          "price": 2
+        },
+        {
+          "id": "9pcs",
+          "label": "9 pcs",
+          "labelAr": "٩ قطع",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "chicken-strips",
+      "englishName": "Chicken Strips",
+      "arabicName": "ستريبس الدجاج",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/chicken-strips.webp",
+      "price": 2.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "3pcs",
+          "label": "3 pcs",
+          "labelAr": "٣ قطع",
+          "price": 2.5
+        },
+        {
+          "id": "6pcs",
+          "label": "6 pcs",
+          "labelAr": "٦ قطع",
+          "price": 4.5
+        },
+        {
+          "id": "9pcs",
+          "label": "9 pcs",
+          "labelAr": "٩ قطع",
+          "price": 6.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "french-fries",
+      "englishName": "French Fries",
+      "arabicName": "بطاطا مقلية",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/french-fries.webp",
+      "price": 1.25,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 1.25
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "curly-fries",
+      "englishName": "Curly Fries",
+      "arabicName": "بطاطا كيرلي",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/curly-fries.webp",
+      "price": 2.25,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 2.25
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "potato-wedges",
+      "englishName": "Potato Wedges",
+      "arabicName": "بطاطا ودجز",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/potato-wedges.webp",
+      "price": 1.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 1.75
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "large-french-fries",
+      "englishName": "Large French Fries",
+      "arabicName": "بطاطا مقلية لارج",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/large-french-fries.webp",
+      "price": 2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "large",
+          "label": "Large",
+          "labelAr": "لارج",
+          "price": 2
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "mozzarella-sticks",
+      "englishName": "Mozzarella Sticks",
+      "arabicName": "أصابع الموزاريلا",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/mozzarella-sticks.webp",
+      "price": 2.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "4pcs",
+          "label": "4 pcs",
+          "labelAr": "٤ قطع",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "chili-cheese-balls",
+      "englishName": "Chili Cheese Balls",
+      "arabicName": "كرات الجبنة الحارة",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/chili-cheese-balls.webp",
+      "price": 2.1,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "4pcs",
+          "label": "4 pcs",
+          "labelAr": "٤ قطع",
+          "price": 2.1
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "sauces",
+      "englishName": "Sauces",
+      "arabicName": "الصوصات",
+      "category": "side-orders",
+      "imagePath": "/menu-products/side-orders/sauces.webp",
+      "price": 0.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "buffalo",
+          "label": "Buffalo",
+          "labelAr": "بفالو",
+          "price": 0.5
+        },
+        {
+          "id": "bbq",
+          "label": "BBQ",
+          "labelAr": "باربكيو",
+          "price": 0.5
+        },
+        {
+          "id": "b-sauce",
+          "label": "B Sauce",
+          "labelAr": "بي صوص",
+          "price": 0.5
+        },
+        {
+          "id": "sweet-chili",
+          "label": "Sweet Chili",
+          "labelAr": "سويت تشيلي",
+          "price": 0.5
+        },
+        {
+          "id": "mayo-mustard",
+          "label": "Mayo Mustard",
+          "labelAr": "مايو ماسترد",
+          "price": 0.5
+        },
+        {
+          "id": "c-sauce",
+          "label": "C Sauce",
+          "labelAr": "سي صوص",
+          "price": 0.5
+        },
+        {
+          "id": "cheddar-cheese",
+          "label": "Cheddar Cheese",
+          "labelAr": "جبنة الشدر",
+          "price": 0.5
+        },
+        {
+          "id": "hot-c",
+          "label": "Hot C",
+          "labelAr": "هوت سي",
+          "price": 0.5
+        },
+        {
+          "id": "dynamite",
+          "label": "Dynamite",
+          "labelAr": "داينمايت",
+          "price": 0.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "tenders",
+      "englishName": "Tenders",
+      "arabicName": "تندرز",
+      "category": "tenders",
+      "imagePath": "/menu-products/tenders/tenders.webp",
+      "price": 2.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "bbq",
+          "label": "3 pcs • BBQ",
+          "labelAr": "باربكيو",
+          "price": 2.5
+        },
+        {
+          "id": "dynamite",
+          "label": "3 pcs • Dynamite",
+          "labelAr": "داينمايت",
+          "price": 2.5
+        },
+        {
+          "id": "honey-mustard",
+          "label": "3 pcs • Honey Mustard",
+          "labelAr": "خردل بالعسل",
+          "price": 2.5
+        },
+        {
+          "id": "buffalo",
+          "label": "3 pcs • Buffalo",
+          "labelAr": "بفالو",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P6",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "fresh-orange-juice",
+      "englishName": "Fresh Orange Juice",
+      "arabicName": "عصير برتقال طبيعي",
+      "category": "drinks",
+      "imagePath": "/menu-products/drinks/fresh-orange-juice.webp",
+      "price": 1.3,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "cup",
+          "label": "Cup",
+          "labelAr": "عادي",
+          "price": 1.3
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "black-coffee",
+      "englishName": "Black Coffee",
+      "arabicName": "قهوة بلاك",
+      "category": "drinks",
+      "imagePath": "/menu-products/drinks/black-coffee.webp",
+      "price": 1.25,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "cup",
+          "label": "Cup",
+          "labelAr": "عادي",
+          "price": 1.25
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "milkshake",
+      "englishName": "Milkshake",
+      "arabicName": "ميلك شيك",
+      "category": "drinks",
+      "imagePath": "/menu-products/drinks/milkshake.webp",
+      "price": 2.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "blueberry",
+          "label": "Blueberry",
+          "labelAr": "توت بري",
+          "price": 2.75
+        },
+        {
+          "id": "chocolate",
+          "label": "Chocolate",
+          "labelAr": "شوكولاته",
+          "price": 2.75
+        },
+        {
+          "id": "strawberry",
+          "label": "Strawberry",
+          "labelAr": "فراولة",
+          "price": 2.75
+        },
+        {
+          "id": "raspberry",
+          "label": "Raspberry",
+          "labelAr": "توت",
+          "price": 2.75
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "soft-drinks",
+      "englishName": "Soft Drinks",
+      "arabicName": "مشروبات غازية",
+      "category": "drinks",
+      "imagePath": "",
+      "price": 0.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 0.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "needs_review",
+      "available": false
+    },
+    {
+      "productId": "juices",
+      "englishName": "Juices",
+      "arabicName": "العصائر",
+      "category": "drinks",
+      "imagePath": "",
+      "price": 0.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 0.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "needs_review",
+      "available": false
+    },
+    {
+      "productId": "mineral-water",
+      "englishName": "Mineral Water",
+      "arabicName": "مياه معدنية",
+      "category": "drinks",
+      "imagePath": "",
+      "price": 0.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "bottle",
+          "label": "Bottle",
+          "labelAr": "عبوة",
+          "price": 0.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "needs_review",
+      "available": false
+    },
+    {
+      "productId": "burgerizz-ice-cream",
+      "englishName": "Burgerizz Ice Cream",
+      "arabicName": "بيرغرايز ايس كريم",
+      "category": "ice-cream",
+      "imagePath": "/menu-products/ice-cream/burgerizz-ice-cream.webp",
+      "price": 1,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "cup",
+          "label": "Cup",
+          "labelAr": "كوب",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "id": "add-flavor",
+          "label": "Add Flavor",
+          "labelAr": "أضف نكهة",
+          "price": 0.25
+        },
+        {
+          "id": "add-cone",
+          "label": "Add Cone",
+          "labelAr": "أضف بسكوته",
+          "price": 0.25
+        }
+      ],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "ceasar-salad",
+      "englishName": "Ceasar Salad",
+      "arabicName": "سلطة سيزر",
+      "category": "healthy-meals",
+      "imagePath": "/menu-products/healthy-meals/ceasar-salad.webp",
+      "price": 1.75,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 1.75
+        },
+        {
+          "id": "with-chicken",
+          "label": "With Grilled Chicken Breast (+1.45)",
+          "labelAr": "اضف صدر دجاج مشوي",
+          "price": 3.2
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "chicken-diet",
+      "englishName": "Chicken Diet",
+      "arabicName": "دجاج دايت",
+      "category": "healthy-meals",
+      "imagePath": "/menu-products/healthy-meals/chicken-diet.webp",
+      "price": 3.2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "large",
+          "label": "Large",
+          "labelAr": "لارج",
+          "price": 3.2
+        },
+        {
+          "id": "xlarge",
+          "label": "X-Large",
+          "labelAr": "اكس لارج",
+          "price": 4.55
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "pasta-salad-mushroom-sauce",
+      "englishName": "Pasta Salad & Mushroom Sauce",
+      "arabicName": "سلطة معكرونة مع صوص الماشروم",
+      "category": "healthy-meals",
+      "imagePath": "/menu-products/healthy-meals/pasta-salad-mushroom-sauce.webp",
+      "price": 3.2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "labelAr": "عادي",
+          "price": 3.2
+        }
+      ],
+      "extras": [],
+      "availabilityNote": null,
+      "sourcePage": "P7",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "pesto-haloum",
+      "englishName": "Pesto Haloum",
+      "arabicName": "بيستو حلوم",
+      "category": "breakfast",
+      "imagePath": "/menu-products/breakfast/pesto-haloum.webp",
+      "price": 3,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 3
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 3.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": "Available until 12 PM",
+      "sourcePage": "P8",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "fairouz",
+      "englishName": "Fairouz",
+      "arabicName": "فيروز",
+      "category": "breakfast",
+      "imagePath": "/menu-products/breakfast/fairouz.webp",
+      "price": 2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": "Available until 12 PM",
+      "sourcePage": "P8",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "fast-wrap",
+      "englishName": "Fast Wrap",
+      "arabicName": "فاست راب",
+      "category": "breakfast",
+      "imagePath": "/menu-products/breakfast/fast-wrap.webp",
+      "price": 2,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 2.5
+        }
+      ],
+      "extras": [],
+      "availabilityNote": "Available until 12 PM",
+      "sourcePage": "P8",
+      "verificationStatus": "approved",
+      "available": true
+    },
+    {
+      "productId": "b-club",
+      "englishName": "B Club",
+      "arabicName": "بي كلوب",
+      "category": "breakfast",
+      "imagePath": "/menu-products/breakfast/b-club.webp",
+      "price": 2.5,
+      "currency": "JOD",
+      "availableOptions": [
+        {
+          "id": "sandwich",
+          "label": "Sandwich",
+          "labelAr": "ساندويش",
+          "price": 2.5
+        },
+        {
+          "id": "meal",
+          "label": "Meal",
+          "labelAr": "وجبة",
+          "price": 3
+        }
+      ],
+      "extras": [],
+      "availabilityNote": "Available until 12 PM",
+      "sourcePage": "P8",
+      "verificationStatus": "approved",
+      "available": true
+    }
+  ]
+}

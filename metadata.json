@@ -1,0 +1,6 @@
+{
+  "name": "BURGERIZZ",
+  "description": "BURGERIZZ — Bold Jordanian burger house crafted since 2016 in Amman. Explore our menu, place online pickup or delivery orders, and visit our branches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
